@@ -46,7 +46,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/venkatesh-kulkarni',
   resumePdf: '/Venkatesh_Kulkarni_Resume.pdf',
   summary:
-    "I'm an ML Lead Engineer at Cigna. In more than ten years at Philips, I built computer vision, NLP and generative AI solutions, from LLM-based analysis of consumer complaints and a RAG chatbot on AWS Bedrock to real-time audio detection and sensor models, along with the MLOps pipelines behind them. Before Philips, I built enterprise software at Societe Generale and Siemens.",
+    "I'm an ML Lead Engineer at Cigna, where I'm building a chatbot powered by retrieval-augmented generation (RAG). In more than ten years at Philips, I built computer vision, NLP and generative AI solutions, from LLM-based analysis of consumer complaints and a RAG chatbot on AWS Bedrock to real-time audio detection and sensor models, along with the MLOps pipelines behind them. Before Philips, I built enterprise software at Societe Generale and Siemens.",
   interests: [
     'Natural Language Processing',
     'Computer Vision',
@@ -67,6 +67,7 @@ export const experience: Job[] = [
   {
     company: 'Cigna',
     roles: [{ title: 'ML Lead Engineer', period: '2026 – Present' }],
+    highlights: ['Building a chatbot powered by retrieval-augmented generation (RAG).'],
   },
   {
     company: 'Philips',
