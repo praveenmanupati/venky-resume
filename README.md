@@ -1,6 +1,6 @@
 # Venkatesh Kulkarni — Resume Site
 
-Resume website for Venkatesh Kulkarni, built with Vite, React and TypeScript.
+Resume website for Venkatesh Kulkarni, built with Vite, React and TypeScript. Live at https://venky-resume.vercel.app.
 
 ## Develop
 
